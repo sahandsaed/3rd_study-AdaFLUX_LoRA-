@@ -1,0 +1,128 @@
+{
+  "iid": {
+    "FL_FullFT": {
+      "final_accuracy": 0.313,
+      "final_f1_macro": 0.2944055863266,
+      "final_f1_weighted": 0.2932360528353993,
+      "final_loss": 1.7822185747207158,
+      "total_time_sec": 4418.3108077049255,
+      "trainable_params": 85806346,
+      "total_params": 85806346,
+      "total_comm_bytes": 17161269200
+    },
+    "FL_LoRA": {
+      "final_accuracy": 0.9889,
+      "final_f1_macro": 0.9889804010374746,
+      "final_f1_weighted": 0.9888965645349354,
+      "final_loss": 0.03651742066916389,
+      "total_time_sec": 3436.794045448303,
+      "trainable_params": 457748,
+      "total_params": 86256404,
+      "total_comm_bytes": 91549600
+    },
+    "FL_AdaLoRA": {
+      "final_accuracy": 0.9884,
+      "final_f1_macro": 0.9885020806171994,
+      "final_f1_weighted": 0.9883939296232608,
+      "final_loss": 0.03819585623439505,
+      "total_time_sec": 3480.816922903061,
+      "trainable_params": 458036,
+      "total_params": 86256728,
+      "total_comm_bytes": 91607200
+    },
+    "FL_AdaFLUX_LoRA": {
+      "final_accuracy": 0.9879,
+      "final_f1_macro": 0.9879962280218633,
+      "final_f1_weighted": 0.9878912298644531,
+      "final_loss": 0.03874030530938716,
+      "total_time_sec": 3481.6443536281586,
+      "trainable_params": 458036,
+      "total_params": 86256728,
+      "total_comm_bytes": 91607200
+    }
+  },
+  "medium": {
+    "FL_FullFT": {
+      "final_accuracy": 0.4959512146356093,
+      "final_f1_macro": 0.4223481008242368,
+      "final_f1_weighted": 0.42531981829835885,
+      "final_loss": 1.6222423267298383,
+      "total_time_sec": 4595.92822432518,
+      "trainable_params": 85806346,
+      "total_params": 85806346,
+      "total_comm_bytes": 17161269200
+    },
+    "FL_LoRA": {
+      "final_accuracy": 0.9675097470758772,
+      "final_f1_macro": 0.9677123133889876,
+      "final_f1_weighted": 0.9674550837929026,
+      "final_loss": 0.1532979563205368,
+      "total_time_sec": 3672.2798194885254,
+      "trainable_params": 457748,
+      "total_params": 86256404,
+      "total_comm_bytes": 91549600
+    },
+    "FL_AdaLoRA": {
+      "final_accuracy": 0.9808057582725183,
+      "final_f1_macro": 0.9808623864990972,
+      "final_f1_weighted": 0.9807844038155047,
+      "final_loss": 0.0742758984019026,
+      "total_time_sec": 3711.6331453323364,
+      "trainable_params": 458036,
+      "total_params": 86256728,
+      "total_comm_bytes": 91607200
+    },
+    "FL_AdaFLUX_LoRA": {
+      "final_accuracy": 0.9706088173547935,
+      "final_f1_macro": 0.9706486081180156,
+      "final_f1_weighted": 0.9704342682801405,
+      "final_loss": 0.11800253610562379,
+      "total_time_sec": 3388.119465112686,
+      "trainable_params": 458036,
+      "total_params": 86256728,
+      "total_comm_bytes": 91607200
+    }
+  },
+  "high": {
+    "FL_FullFT": {
+      "final_accuracy": 0.10466859942017395,
+      "final_f1_macro": 0.026530112543911143,
+      "final_f1_weighted": 0.026750044954875193,
+      "final_loss": 4.673046647874029,
+      "total_time_sec": 4629.103221893311,
+      "trainable_params": 85806346,
+      "total_params": 85806346,
+      "total_comm_bytes": 17161269200
+    },
+    "FL_LoRA": {
+      "final_accuracy": 0.9214235729281216,
+      "final_f1_macro": 0.921873857072233,
+      "final_f1_weighted": 0.9217291705781444,
+      "final_loss": 0.4253956248127236,
+      "total_time_sec": 3504.1955151557922,
+      "trainable_params": 457748,
+      "total_params": 86256404,
+      "total_comm_bytes": 91549600
+    },
+    "FL_AdaLoRA": {
+      "final_accuracy": 0.8888333499950015,
+      "final_f1_macro": 0.8852632172491746,
+      "final_f1_weighted": 0.8857283097610833,
+      "final_loss": 0.5406169479842672,
+      "total_time_sec": 3324.1633594036102,
+      "trainable_params": 458036,
+      "total_params": 86256728,
+      "total_comm_bytes": 91607200
+    },
+    "FL_AdaFLUX_LoRA": {
+      "final_accuracy": 0.972408277516745,
+      "final_f1_macro": 0.9725939611155795,
+      "final_f1_weighted": 0.9726037523552444,
+      "final_loss": 0.22874050365195447,
+      "total_time_sec": 3097.245539665222,
+      "trainable_params": 458036,
+      "total_params": 86256728,
+      "total_comm_bytes": 91607200
+    }
+  }
+}

@@ -1,0 +1,51 @@
+experiment_name: "AdaFLUX-LoRA-CIFAR10"
+seed: 42
+
+dataset:
+  name: "CIFAR10"
+  num_classes: 10
+  num_clients: 10
+
+  split_generator: "DIRICHLET"
+  non_iid_type: "label_skew"
+  non_iid_level: "medium"
+  out_dir: "data/cur_datasets"
+  drifting: false
+
+federated:
+  rounds: 5
+  fit_clients_per_round: 5
+  eval_clients_per_round: 10
+  ip: "127.0.0.1"
+  port: 8080
+
+model:
+  base_model: "google/vit-base-patch16-224-in21k"
+
+  lora_r: 8
+  lora_alpha: 16
+  lora_dropout: 0.1
+  lora_target_modules: ["query", "key", "value"]
+
+  adalora_tinit: 0
+  adalora_tfinal: 500
+  adalora_deltaT: 50
+  adalora_beta1: 0.85
+  adalora_beta2: 0.85
+  adalora_orth_reg: 0.0
+
+training:
+  batch_size: 8
+  local_epochs: 1
+  lr: 5e-4
+  weight_decay: 0.05
+  client_eval_ratio: 0.2
+
+clustering:
+  enabled: true
+  algorithm: "dbscan"
+  recluster_every: 1
+
+logging:
+  tensorboard: true
+  save_checkpoints: true
